@@ -9,7 +9,7 @@ import feedparser
 from datetime import datetime, timedelta
 
 
-bot = telebot.TeleBot("8216945229:AAFX3Q7gGsNU-P56G1pzV_V0_WsgMgfIArg")
+bot = telebot.TeleBot("TOKEN")
 
 # Команды
 
@@ -119,3 +119,4 @@ def send_news(message):
         bot.send_message(user_id, text)
 
 bot.polling()
+
